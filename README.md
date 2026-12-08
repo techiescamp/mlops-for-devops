@@ -18,6 +18,7 @@ If you are completely new to MLOps, read our [DevOps to MLOps guide](https://dev
 - [Tech Stack](#tech-stack)
 - [Phase 1: Local Dev & Pipelines](#phase-1-local-development--data-pipelines-start-here)
 - [Phase 2: Enterprise Orchestration for ML](#phase-2-enterprise--orchestration-for-ml)
+- [Phase 3: LLMOps](#phase-3-llmops)
 - [Recommended MLOps Reading](#recommended-reading)
 ---
 
@@ -100,11 +101,21 @@ The following guides explain each of these areas using specific open-source MLOp
 
 Code: `phase-2-enterprise-setup/`
 
-## Capstone MLOps Project: End-to-End MLOps Projects on Kubernetes | 🔜 Planned |
+## Phase 3: LLMOps
 
-In this capstone project, you'll build a production-style MLOps platform on Kubernetes by combining everything you've learned throughout this series.
+**Goal:** Understand the basics of foundational models and run an LLM on your local setup using Ollama.
 
-By the end, you'll have built an enterprise-grade MLOps workflow that mirrors how modern organizations develop, train, track, and operate machine learning models on Kubernetes.
+**Use case throughout:** Internal DevOps assistant for troubleshooting, documentation Q&A, and runbook automation. One problem, end to end — keeping focus on infrastructure and operations, not ML theory.
+
+| Step | Title | Guide |
+|------|-------|-------|
+| 1 | Foundational Model | 🔃 In Progress |
+| 2 | Embeddings for RAG | 🔃 In Progress |
+| 3 | Vector Databases | 🔃 In Progress |
+| 4 | Retrieval-Augmented Generation (RAG) | 🔃 In Progress |
+| 5 | Designing a RAG Pipeline | 🔃 In Progress |
+| 6 | Vectorless RAG Basics | 🔃 In Progress |
+| 7 | RAG Evaluation | 🔃 In Progress |
 
 ---
 
