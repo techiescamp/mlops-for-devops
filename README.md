@@ -110,7 +110,7 @@ Code: `phase-2-enterprise-setup/`
 | Step | Title | Guide |
 |------|-------|-------|
 | 1 | Foundational Model | 🔃 In Progress |
-| 2 | Embeddings for RAG | 🔃 In Progress |
+| 2 | Embeddings | 🔃 In Progress |
 | 3 | Vector Databases | 🔃 In Progress |
 | 4 | Retrieval-Augmented Generation (RAG) | 🔃 In Progress |
 | 5 | Designing a RAG Pipeline | 🔃 In Progress |
