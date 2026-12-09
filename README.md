@@ -128,8 +128,6 @@ Code: `phase-3-gpu-infra/`
 
 **Goal:** Understand how LLM applications are built and run, from foundational models and RAG basics to production-style RAG pipelines on AWS and Kubernetes.
 
-**Use case throughout:** Internal DevOps assistant for troubleshooting, documentation Q&A, and runbook automation. One problem, end to end — keeping focus on infrastructure and operations, not ML theory.
-
 This phase covers the following key LLMOps areas:
 
 - Foundational models and running LLMs locally
