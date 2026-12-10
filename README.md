@@ -18,6 +18,8 @@ If you are completely new to MLOps, read our [DevOps to MLOps guide](https://dev
 - [Tech Stack](#tech-stack)
 - [Phase 1: Local Dev & Pipelines](#phase-1-local-development--data-pipelines-start-here)
 - [Phase 2: Enterprise Orchestration for ML](#phase-2-enterprise--orchestration-for-ml)
+- [Phase 3: GPU Infrastructure on Kubernetes](#phase-3-gpu-infrastructure-on-kubernetes)
+- [Phase 4: LLMOps with RAG](#phase-4-llmops-with-rag)
 - [Recommended MLOps Reading](#recommended-reading)
 ---
 
@@ -49,6 +51,8 @@ Here is the tech stack you will be using in this setup.
 | API / Serving | FastAPI, Flask, Docker, KServe |
 | ML Orchestration | Kubeflow, MLflow Pipelines |
 | Monitoring | Evidently AI |
+| GPU on Kubernetes | NVIDIA GPU Operator, Kubernetes DRA |
+| LLMOps | Ollama, Vector Databases, RAG |
 | Infrastructure | Kubernetes, Helm |
 
 ---
@@ -100,11 +104,57 @@ The following guides explain each of these areas using specific open-source MLOp
 
 Code: `phase-2-enterprise-setup/`
 
-## Capstone MLOps Project: End-to-End MLOps Projects on Kubernetes | 🔜 Planned |
+## Phase 3: GPU Infrastructure on Kubernetes
 
-In this capstone project, you'll build a production-style MLOps platform on Kubernetes by combining everything you've learned throughout this series.
+**Goal:** Understand how Kubernetes finds, schedules, and shares GPUs, so ML and LLM workloads can use costly GPU hardware in an efficient way.
 
-By the end, you'll have built an enterprise-grade MLOps workflow that mirrors how modern organizations develop, train, track, and operate machine learning models on Kubernetes.
+This phase covers the following key GPU areas:
+
+- How Kubernetes discovers and schedules GPUs
+- GPU sharing strategies
+- Dynamic Resource Allocation (DRA) for GPUs
+
+The following guides explain each of these areas with hands-on examples.
+
+| Step | Title | Guide |
+|------|-------|-------|
+| 1 | How Kubernetes Actually Runs GPU Workloads | [Read the Guide](https://newsletter.devopscube.com/p/gpu-scheduling-kubernetes) |
+| 2 | Kubernetes GPU Sharing Strategies | [Read the Guide](https://newsletter.devopscube.com/p/kubernetes-gpu-sharing-strategies) |
+| 3 | Kubernetes Dynamic Resource Allocation (DRA) | [Read the Guide](https://newsletter.devopscube.com/p/kubernetes-dynamic-resource-allocation-dra) |
+
+Code: `phase-3-gpu-infra/`
+
+## Phase 4: LLMOps with RAG
+
+**Goal:** Understand how LLM applications are built and run, from foundational models and RAG basics to production-style RAG pipelines on AWS and Kubernetes.
+
+This phase covers the following key LLMOps areas:
+
+- Foundational models and running LLMs locally
+- Embeddings and vector databases
+- RAG design and pipelines
+- RAG on AWS and Kubernetes
+- RAG monitoring
+- Vectorless RAG
+- RAG evaluation
+
+The following guides explain each of these areas, moving from concepts to hands-on setups.
+
+| Step | Title | Guide |
+|------|-------|-------|
+| 1 | Foundational Models Explained | [Read the Guide](https://newsletter.devopscube.com/p/foundation-models-explained) |
+| 2 | Embeddings for RAG | 🔃 In Progress |
+| 3 | Vector Databases | 🔃 In Progress |
+| 4 | Retrieval-Augmented Generation (RAG) Explained | 🔃 In Progress |
+| 5 | Designing a RAG Pipeline | 🔃 In Progress |
+| 6 | Building a RAG Chatbot (Hands-on) | 🔃 In Progress |
+| 7 | Setting up RAG Using AWS (Hands-on) | 🔃 In Progress |
+| 8 | RAG on Kubernetes (Hands-on) | 🔃 In Progress |
+| 9 | RAG Monitoring on AWS (Hands-on) | 🔃 In Progress |
+| 10 | Vectorless RAG Basics | 🔃 In Progress |
+| 11 | Vectorless RAG (Hands-on) | 🔃 In Progress |
+| 12 | RAG Evaluation Explained | 🔃 In Progress |
+| 13 | RAG Evaluation (Hands-on) | 🔃 In Progress |
 
 ---
 
