@@ -142,7 +142,7 @@ The following guides explain each of these areas, moving from concepts to hands-
 
 | Step | Title | Guide |
 |------|-------|-------|
-| 1 | Foundational Models Explained | 🔃 In Progress |
+| 1 | Foundational Models Explained | [Read the Guide](https://newsletter.devopscube.com/p/foundation-models-explained) |
 | 2 | Embeddings for RAG | 🔃 In Progress |
 | 3 | Vector Databases | 🔃 In Progress |
 | 4 | Retrieval-Augmented Generation (RAG) Explained | 🔃 In Progress |
