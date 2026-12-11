@@ -144,17 +144,17 @@ The following guides explain each of these areas, moving from concepts to hands-
 |------|-------|-------|
 | 1 | Foundational Models Explained | [Read the Guide](https://newsletter.devopscube.com/p/foundation-models-explained) |
 | 2 | Embeddings for RAG | [Read the Guide](https://newsletter.devopscube.com/p/embeddings-devops) |
-| 3 | Vector Databases | 🔃 In Progress |
-| 4 | Retrieval-Augmented Generation (RAG) Explained | 🔃 In Progress |
-| 5 | Designing a RAG Pipeline | 🔃 In Progress |
-| 6 | Building a RAG Chatbot (Hands-on) | 🔃 In Progress |
-| 7 | Setting up RAG Using AWS (Hands-on) | 🔃 In Progress |
-| 8 | RAG on Kubernetes (Hands-on) | 🔃 In Progress |
-| 9 | RAG Monitoring on AWS (Hands-on) | 🔃 In Progress |
-| 10 | Vectorless RAG Basics | 🔃 In Progress |
-| 11 | Vectorless RAG (Hands-on) | 🔃 In Progress |
-| 12 | RAG Evaluation Explained | 🔃 In Progress |
-| 13 | RAG Evaluation (Hands-on) | 🔃 In Progress |
+| 3 | Vector Databases | 🗓 Planned |
+| 4 | Retrieval-Augmented Generation (RAG) Explained | 🗓 Planned |
+| 5 | Designing a RAG Pipeline | 🗓 Planned |
+| 6 | Building a RAG Chatbot (Hands-on) | 🗓 Planned |
+| 7 | Setting up RAG Using AWS (Hands-on) | 🗓 Planned |
+| 8 | RAG on Kubernetes (Hands-on) | 🗓 Planned |
+| 9 | RAG Monitoring on AWS (Hands-on) | 🗓 Planned |
+| 10 | Vectorless RAG Basics | 🗓 Planned |
+| 11 | Vectorless RAG (Hands-on) | 🗓 Planned |
+| 12 | RAG Evaluation Explained | 🗓 Planned |
+| 13 | RAG Evaluation (Hands-on) | 🗓 Planned |
 
 ---
 
